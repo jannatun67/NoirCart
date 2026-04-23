@@ -2,7 +2,7 @@
 
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import type { UserPublic, JwtPayload } from "@/types";
+import type { UserPublic } from "@/types";
 
 interface AuthState {
   user: UserPublic | null;
